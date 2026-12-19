@@ -8,32 +8,33 @@
 ✨原《冒险王·神兵传奇》的复刻版，并进行衍生开发✨
 
 </div>
+<p align="center">
+  <a href="https://github.com/kitUIN/KingOfAdventures-Releases/releases"><img src="https://img.shields.io/github/v/release/kitUIN/KingOfAdventures-Releases?style=flat-square" alt="release"></a>
+  <a href="https://github.com/kitUIN/KingOfAdventures-Releases/releases"><img src="https://img.shields.io/badge/Windows_x64-0078D4?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNCAxNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDBoNnY2SDB6TTggMGg2djZIOHpNMCA4aDZ2Nkgwek04IDhoNnY2SDh6Ii8%2BPC9zdmc%2B" alt="Windows x64"></a>
+<a href="https://github.com/kitUIN/KingOfAdventures-Releases/releases"><img src="https://img.shields.io/badge/Windows_Arm64-0078D4?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNCAxNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDBoNnY2SDB6TTggMGg2djZIOHpNMCA4aDZ2Nkgwek04IDhoNnY2SDh6Ii8%2BPC9zdmc%2B" alt="Windows Arm64"></a>
+<a href="https://github.com/kitUIN/KingOfAdventures-Releases/releases"><img src="https://img.shields.io/badge/Android-00875F?style=flat-square&logo=android&logoColor=white" alt="Android"></a>
+</p>
 
 ## KingOfAdventures-Releases
 
 《冒险王·神兵传奇》K版（kitUIN复刻版）的 Windows 版本下载、更新公告与问题反馈。
 
-[打开 K 版玩家 Wiki](https://kituin.github.io/KingOfAdventures-Releases/) · 查询装备掉落、关卡路线、职业技能与精灵进化。
-
 根据原《冒险王·神兵传奇》Flash版进行的Unity复刻版本，并在此基础上进行衍生开发，仅供学习交流使用，禁止用于商业。
-
-## 复刻进度
-
-当前进度90%，部分画面与功能仍然缺失，但主体已经可玩
 
 ## 后续功能衍生
 - [x] [画面改进](#%E7%94%BB%E9%9D%A2%E6%94%B9%E8%BF%9B)，多分辨率支持
 - [x] [伤害颜色与暴击闪避](#%E4%BC%A4%E5%AE%B3%E9%A2%9C%E8%89%B2)
 - [x] [远程联机](#%E8%BF%9C%E7%A8%8B%E8%81%94%E6%9C%BA)功能
+- [x] 货币系统
+- [ ] （测试中）支持`Android`端，`Windows ARM64`端
 - [ ] （测试中）九项基础属性(力量，体质，强壮，智力，知识，精神，精准，灵巧，会心)
+- [ ] （测试中）商城系统
 - [ ] 人物更高等级
 - [ ] 装备更高强化等级
 - [ ] 装备镶嵌宝石
 - [ ] 新装备：饰品
 - [ ] 技能树：被动技能
 - [ ] 新关卡
-- [x] 货币系统
-- [ ] （测试中）商城系统
 - [ ] 药剂系统
 
 ### 画面改进
@@ -59,8 +60,8 @@
 
 | 联机方式 | 示意图 |
 |---|---|
-|局域网联机|<img width="757" height="397" alt="image" src="https://github.com/user-attachments/assets/a1487992-e243-40c8-a0e8-8492c514a51a" />|
-|ZeroTier联机|<img width="755" height="394" alt="image" src="https://github.com/user-attachments/assets/5d22c2fb-f407-48c1-9a25-10819fe5d15f" />|
+|局域网联机|<img width="428" height="220" alt="image" src="https://github.com/user-attachments/assets/7f339f37-1b1b-48fd-b0d5-e0e9c893e58d" />|
+|ZeroTier联机|<img width="428" height="220" alt="image" src="https://github.com/user-attachments/assets/886ca57f-393b-4cd1-b33d-8865732b392e" />|
 
 ## 鸣谢
 - 《冒险王·神兵传奇》Flash版
